@@ -1,0 +1,14 @@
+# bagimliliklar
+node_modules/
+
+# istek kayitlari her calistirmada buyur, depoya girmez
+logs/*.log
+
+# ortam degiskenleri
+.env
+
+# editor ve isletim sistemi dosyalari
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

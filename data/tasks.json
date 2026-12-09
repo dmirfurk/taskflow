@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Giriş API'sini yaz",
+    "description": "POST /login ucunu ve hata mesajlarını hazırla",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-01T08:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Veritabanı yedekleme betiğini kur",
+    "description": "Gece 03:00'te çalışan günlük yedek",
+    "status": "todo",
+    "priority": "medium",
+    "assignee": "ayse",
+    "createdAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Ödeme sayfasındaki hatayı düzelt",
+    "description": "Kart numarası boşken sayfa donuyor",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-02T13:45:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "README'yi güncelle",
+    "description": "Kurulum adımlarına Node sürümünü ekle",
+    "status": "todo",
+    "priority": "low",
+    "assignee": null,
+    "createdAt": "2026-12-03T11:10:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Backend testlerini Postman'de hazırla",
+    "description": "Görev uçları için koleksiyon oluştur",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "zeynep",
+    "createdAt": "2026-12-04T14:00:00.000Z"
+  }
+]
